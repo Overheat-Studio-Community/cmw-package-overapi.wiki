@@ -2,10 +2,8 @@
 
 
 ```php
-<?php
 use CMW\Controller\OverApi\OverApi;
 OverApi::returnError(RequestsErrorsTypes::NOT_FOUND, ['unable to find user']);
-?>
 ```
 
 List of `RequestsErrorsTypes` is available [here](https://github.com/Overheat-Studio-Community/cmw-package-overapi/blob/main/Type/RequestsErrorsTypes.php)
